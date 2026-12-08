@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# أضف رابط خريطة الموقع بعد تحديد النطاق النهائي:
+# Sitemap: https://your-domain.example/sitemap.xml
